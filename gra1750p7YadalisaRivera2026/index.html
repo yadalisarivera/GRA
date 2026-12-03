@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silent Hill | Yadalisa Rivera, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+	html {
+		scroll-behavior: smooth;
+	}
+	body {
+		margin: 0;
+		padding: 30px 15px;
+		background-color: #0a0a0b;
+		background-image: linear-gradient(to bottom, #0a0a0b 0%, #6B1412 100%);
+		min-height: 100vh;
+		color: #e2e5e9;
+		font-family: Arial, Helvetica, sans-serif;
+	}
+	.wrapper {
+		width: 1024px;
+		max-width: 100%;
+		margin: 0 auto;
+		display: block;
+		background-color: #141619;
+		border: 1px solid #262b30;
+		border-top: 4px solid #6B1412;
+		padding: 35px;
+		box-sizing: border-box;
+		box-shadow: 0 0 50px #000000;
+	}
+	.subtitle-top {
+		text-align: center;
+		font-family: 'Special Elite', monospace;
+		font-size: 13px;
+		letter-spacing: 5px;
+		color: #9ea4ab;
+		text-transform: uppercase;
+		margin-bottom: 6px;
+	}
+	.title-fog-zone {
+		position: relative;
+		padding: 12px 0 18px 0;
+		margin-bottom: 8px;
+		background-image: radial-gradient(ellipse at center, rgba(160, 172, 184, 0.16) 0%, rgba(107, 20, 18, 0.12) 45%, transparent 75%);
+		overflow: hidden;
+	}
+	.title-fog-zone::before {
+		content: "";
+		position: absolute;
+		top: 0;
+		left: -20%;
+		width: 140%;
+		height: 100%;
+		background-image: 
+			radial-gradient(ellipse at 30% 50%, rgba(226, 229, 233, 0.14) 0%, transparent 60%),
+			radial-gradient(ellipse at 70% 50%, rgba(158, 164, 171, 0.12) 0%, transparent 60%);
+		pointer-events: none;
+		animation: fogDrift 9s ease-in-out infinite alternate;
+	}
+	@keyframes fogDrift {
+		0% {
+			transform: translateX(-4%) scale(1);
+			opacity: 0.65;
+		}
+		100% {
+			transform: translateX(4%) scale(1.06);
+			opacity: 1;
+		}
+	}
+	h1 {
+		position: relative;
+		z-index: 2;
+		font-family: 'Cinzel', Georgia, serif;
+		color: #e2e5e9;
+		text-align: center;
+		font-size: 56px;
+		letter-spacing: 10px;
+		margin: 0;
+		text-transform: uppercase;
+		text-shadow: 
+			0 0 14px rgba(226, 229, 233, 0.55),
+			0 0 28px rgba(189, 34, 34, 0.75),
+			3px 3px 12px #000000;
+		animation: silentHillFlicker 5.5s infinite alternate;
+	}
+	@keyframes silentHillFlicker {
+		0%, 88%, 92%, 96%, 100% {
+			opacity: 1;
+			text-shadow: 
+				0 0 14px rgba(226, 229, 233, 0.55),
+				0 0 28px rgba(189, 34, 34, 0.75),
+				3px 3px 12px #000000;
+		}
+		90% {
+			opacity: 0.62;
+			text-shadow: 
+				0 0 6px rgba(226, 229, 233, 0.2),
+				0 0 12px rgba(107, 20, 18, 0.4),
+				3px 3px 12px #000000;
+		}
+		94% {
+			opacity: 0.85;
+			text-shadow: 
+				0 0 22px rgba(226, 229, 233, 0.85),
+				0 0 38px rgba(189, 34, 34, 0.95),
+				3px 3px 12px #000000;
+		}
+	}
+	h2 {
+		font-family: 'Cinzel', Georgia, serif;
+		color: #e2e5e9;
+		font-size: 25px;
+		letter-spacing: 4px;
+		border-bottom: 1px solid #262b30;
+		border-left: 4px solid #6B1412;
+		padding: 7px 0 7px 14px;
+		margin-top: 40px;
+		margin-bottom: 20px;
+		background-color: #1b1112;
+	}
+	nav {
+		background-color: #0a0a0b;
+		border-top: 1px solid #262b30;
+		border-bottom: 2px solid #6B1412;
+		text-align: center;
+		margin-bottom: 28px;
+	}
+	ul {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	li {
+		display: inline-block;
+		margin: 4px;
+	}
+	li a {
+		display: block;
+		padding: 10px 16px;
+		font-size: 15px;
+		font-family: 'Cinzel', Georgia, serif;
+		color: #e2e5e9;
+		text-decoration: none;
+		letter-spacing: 2.5px;
+	}
+	li a:hover {
+		color: #ffffff;
+		background-color: #6B1412;
+	}
+	.hero-trailer {
+		width: 100%;
+		background-color: #0a0a0b;
+		border: 1px solid #262b30;
+		margin-bottom: 30px;
+		box-sizing: border-box;
+		box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9);
+	}
+	.hero-trailer iframe {
+		width: 100%;
+		height: 520px;
+		border: 0;
+		display: block;
+	}
+	.trailer-caption {
+		background-color: #0a0a0b;
+		border-top: 2px solid #6B1412;
+		padding: 16px 22px;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+	.welcome-sign {
+		font-family: 'Special Elite', monospace;
+		font-size: 12px;
+		letter-spacing: 2px;
+		color: #bd2222;
+		margin-bottom: 4px;
+	}
+	.banner-tagline {
+		font-family: 'Special Elite', monospace;
+		font-size: 18px;
+		color: #e2e5e9;
+		margin: 0;
+	}
+	.trailer-fallback {
+		font-family: 'Special Elite', monospace;
+		font-size: 13px;
+		color: #bd2222;
+		text-decoration: underline;
+	}
+	main {
+		line-height: 1.75;
+		color: #c8cdd3;
+	}
+	.case-file {
+		background-color: #0c0d0f;
+		border: 1px dashed #73261d;
+		padding: 14px 20px;
+		margin-bottom: 20px;
+		font-family: 'Special Elite', monospace;
+		font-size: 13px;
+		color: #e2e5e9;
+	}
+	.case-file strong {
+		color: #bd2222;
+	}
+	.siren-quote {
+		margin: 24px 0;
+		padding: 16px 22px;
+		background-color: #1c0d0e;
+		border-left: 3px solid #bd2222;
+		font-family: 'Special Elite', monospace;
+		font-size: 16px;
+		color: #e2e5e9;
+	}
+	.lore-grid, .gallery-grid, .cast-grid {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 18px;
+	}
+	.lore-box, .gallery-card, .cast-card {
+		flex: 1 1 260px;
+		background-color: #0c0d0f;
+		border: 1px solid #262b30;
+		border-top: 3px solid #6B1412;
+		padding: 16px;
+		box-sizing: border-box;
+	}
+	.lore-box h3 {
+		font-family: 'Cinzel', Georgia, serif;
+		font-size: 16px;
+		color: #e2e5e9;
+		margin: 0 0 8px 0;
+	}
+	.lore-box p {
+		font-family: 'Special Elite', monospace;
+		font-size: 13px;
+		color: #9ea4ab;
+		margin: 0;
+	}
+	.gallery-card {
+		text-align: center;
+	}
+	.gallery-card img {
+		width: 100%;
+		height: 190px;
+		object-fit: cover;
+		display: block;
+		background-color: #141619;
+		margin-bottom: 10px;
+	}
+	.gallery-card p {
+		margin: 0 0 4px 0;
+		font-family: 'Cinzel', Georgia, serif;
+		font-size: 14px;
+		color: #e2e5e9;
+	}
+	.gallery-card small {
+		font-family: 'Special Elite', monospace;
+		font-size: 11px;
+		color: #9ea4ab;
+	}
+	.cast-card {
+		flex: 1 1 180px;
+		text-align: center;
+	}
+	.cast-card strong {
+		display: block;
+		font-family: 'Cinzel', Georgia, serif;
+		font-size: 16px;
+		color: #e2e5e9;
+		margin-bottom: 5px;
+	}
+	.cast-card span {
+		font-family: 'Special Elite', monospace;
+		font-size: 13px;
+		color: #bd2222;
+	}
+	.follow-links {
+		text-align: center;
+		padding: 12px 0;
+	}
+	.follow-btn {
+		display: inline-block;
+		background-color: #0a0a0b;
+		color: #e2e5e9;
+		text-decoration: none;
+		font-family: 'Cinzel', Georgia, serif;
+		font-size: 15px;
+		letter-spacing: 2px;
+		padding: 12px 22px;
+		margin: 8px;
+		border: 1px solid #6B1412;
+	}
+	.follow-btn:hover {
+		background-color: #6B1412;
+		color: #ffffff;
+	}
+	footer {
+		margin-top: 40px;
+		border-top: 1px solid #262b30;
+		font-size: 12px;
+		padding-top: 16px;
+		color: #9ea4ab;
+		font-family: Constantia, "Lucida Bright", "DejaVu Serif", Georgia, "serif";
+	}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+	<div class="title-fog-zone">
+		<div class="subtitle-top">Population: 0 • Toluca County, WV</div>
+		<h1>Silent Hill</h1>
+	</div>
+
+	<nav>
+		<ul>
+			<li><a href="#home">Trailer</a></li>
+			<li><a href="#synopsis">Synopsis</a></li>
+			<li><a href="#lore">The Town</a></li>
+			<li><a href="#gallery">Gallery</a></li>
+			<li><a href="#cast">Cast &amp; Crew</a></li>
+			<li><a href="#follow">Follow</a></li>
+		</ul>
+	</nav>
+
+	<div class="hero-trailer" id="home">
+		<iframe src="https://www.youtube-nocookie.com/embed/1mfnhu8sO5k" title="Silent Hill Official Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		<div class="trailer-caption">
+			<div>
+				<div class="welcome-sign">WELCOME TO SILENT HILL — OFFICIAL THEATRICAL TRAILER</div>
+				<p class="banner-tagline">"The fire doesn't cleanse... it blackens."</p>
+			</div>
+			<a href="https://www.youtube.com/watch?v=1mfnhu8sO5k" target="_blank" class="trailer-fallback">Open on YouTube →</a>
+		</div>
+	</div>
+
+	<main>
+		<section id="synopsis">
+			<h2>Synopsis</h2>
+			<div class="case-file">
+				<strong>CASE FILE:</strong> #SH-2006  | 
+				<strong>RELEASED:</strong> April 21, 2006  | 
+				<strong>RATING:</strong> R  | 
+				<strong>RUNTIME:</strong> 2h 5m
+			</div>
+			<p>Desperate to cure her adopted daughter Sharon of dangerous sleepwalking episodes and recurring nightmares about a phantom town, Rose Da Silva drives into the restricted ghost town of Silent Hill, West Virginia. After crashing her car at the edge of the ash-choked streets, Rose awakens to find Sharon missing.</p>
+			<p>Joined by motorcycle officer Cybil Bennett, Rose searches the decaying school, church, and hospital—only to learn that whenever the rusted air-raid sirens wail, daylight collapses into the "Otherworld," a nightmare dimension ruled by darkness, barbed wire, and manifestations of Alessa's vengeance.</p>
+			<div class="siren-quote">
+				"In my restless dreams, I see that town... Silent Hill."
+			</div>
+		</section>
+
+		<section id="lore">
+			<h2>Town Phenomena</h2>
+			<div class="lore-grid">
+				<div class="lore-box">
+					<h3>The Fog World</h3>
+					<p>Blanketed in perpetual mist and falling coal ash from the underground seam fire of 1974. Roads end in bottomless chasms, isolating anyone who crosses the county line.</p>
+				</div>
+				<div class="lore-box">
+					<h3>The Otherworld</h3>
+					<p>Triggered by the wail of rusted sirens. Walls peel away into corroded steel, chain-link fences, and pitch darkness where creatures emerge from the shadows.</p>
+				</div>
+				<div class="lore-box">
+					<h3>Pocket Radio</h3>
+					<p>Emits bursts of distorted static whenever manifestations—such as the Grey Children, Dark Nurses, or Red Pyramid—draw near in the dark.</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="gallery">
+			<h2>Gallery</h2>
+			<div class="gallery-grid">
+				<div class="gallery-card">
+					<img src="gallery1.jpg" alt="Welcome to Silent Hill Sign">
+					<p>The Fog-Covered Town</p>
+					<small>Ash &amp; Isolation</small>
+				</div>
+				<div class="gallery-card">
+					<img src="gallery2.jpg" alt="The Otherworld Siren Shift">
+					<p>The Otherworld Shift</p>
+					<small>When the Siren Sounds</small>
+				</div>
+				<div class="gallery-card">
+					<img src="gallery3.jpg" alt="Red Pyramid">
+					<p>Red Pyramid</p>
+					<small>Executioner of the Dark</small>
+				</div>
+			</div>
+		</section>
+
+		<section id="cast">
+			<h2>Cast &amp; Crew</h2>
+			<div class="cast-grid">
+				<div class="cast-card">
+					<strong>Christophe Gans</strong>
+					<span>Director</span>
+				</div>
+				<div class="cast-card">
+					<strong>Radha Mitchell</strong>
+					<span>Rose Da Silva</span>
+				</div>
+				<div class="cast-card">
+					<strong>Sean Bean</strong>
+					<span>Christopher Da Silva</span>
+				</div>
+				<div class="cast-card">
+					<strong>Laurie Holden</strong>
+					<span>Cybil Bennett</span>
+				</div>
+				<div class="cast-card">
+					<strong>Jodelle Ferland</strong>
+					<span>Sharon / Alessa</span>
+				</div>
+			</div>
+		</section>
+
+		<section id="follow">
+			<h2>Follow</h2>
+			<div class="follow-links">
+				<a href="#home" class="follow-btn">Watch Trailer</a>
+				<a href="#lore" class="follow-btn">Midwich Archives</a>
+				<a href="#cast" class="follow-btn">Cast &amp; Crew</a>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>© 2026, Yadalisa Rivera. This is a fictitious web page created solely for the purpose of education and training. All products and people associated with this web page are also fictitious. Any resemblance to real brands, products, or people is purely coincidental. Information provided about the product is also fictitious and should not be construed to be representative of actual products on the market in a similar product category.</p>
+	</footer>
+</div>
+</body>
+</html>
